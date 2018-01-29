@@ -41,4 +41,4 @@ Please keep in mind that transmitting on certain frequencies without special per
 * reads data from stdin
 * based on threads
 
-## **Developed by **[Mohammad AlYasfo](https://www.facebook.com/MohammadYasfo)
+Developed by [Mohammad AlYasfo](https://www.facebook.com/MohammadYasfo)
